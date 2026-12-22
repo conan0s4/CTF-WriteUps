@@ -18,9 +18,6 @@ A collection of cybersecurity and technical writeups documenting the labs I comp
 ┌─[kali@conanos4]─[~/writeups]
 └──╼$ ls
 
-IT Lab Writeups/
-Penetration Testing Project/
-html version/
 writeups/
 README.md
 .gitattributes 
